@@ -123,7 +123,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 virtualenv/
 virtualenv/*
@@ -173,3 +172,4 @@ node-cron/node_modules/
 node-cron/nohup.out
 package-lock.json
 node_modules
+config.bat
